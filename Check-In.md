@@ -6,9 +6,9 @@ And it's Okay to leave blank cells.
 
 | name  | 技能 ,背景  | 興趣 | 其他 other info  | projects | github |
 | - | - | - | - | - | - |
-| Luke Chi  | java/js web <br> dart  | TDD, DDD <br> Clean Architecture <br> Audio Streaming <br> Map  | .  | [Taipei Bus](https://play.google.com/store/apps/details?id=org.smartapp.myfirstapp)  | lukechi1219 |
-| tbd | - | - | - | - | - |
-| tbd | - | - | - | - | - |
+| Chloe Hsu | - | - | - | - | - |
+| Joannie Huang | - | - | - | - | - |
+| Luke Chi  | java/js web  | TDD, DDD <br> Clean Architecture <br> Audio Streaming <br> Map  | .  | [Taipei Bus](https://play.google.com/store/apps/details?id=org.smartapp.myfirstapp)  | lukechi1219 |
 | tbd | - | - | - | - | - |
 | tbd | - | - | - | - | - |
 | tbd | - | - | - | - | - |
