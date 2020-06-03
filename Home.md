@@ -19,11 +19,18 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
 * 其他連結
   * medium -> [link](https://medium.com/@flutter.taipei)
   * [台灣 Flutter App 蒐集計畫](https://medium.com/flutter-taipei/%E5%8F%B0%E7%81%A3-flutter-app-%E8%92%90%E9%9B%86%E8%A8%88%E7%95%AB-3bc6a33255cd)
+  * 投票 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2618409308426010/)
 
 .
 
 * 徵才
-  * 4/15 TSMC -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2625835111016763/)
+  * 05/05 Anytime App [link](https://www.facebook.com/groups/2554431454823796/permalink/2642565309343743/)
+  * 04/20 鏡傳媒-READr [link](https://www.facebook.com/groups/2554431454823796/permalink/2630628057204135/)
+  * 04/15 TSMC [link](https://www.facebook.com/groups/2554431454823796/permalink/2625835111016763/)
+  * 04/14 依賴傳媒娛樂 [link](https://www.facebook.com/groups/2554431454823796/permalink/2625269887739952/)
+  * 04/14 綺軒電子資訊 [link](https://www.facebook.com/groups/2554431454823796/permalink/2625273117739629/)
+  * 03/11 多快出行 [link](https://www.facebook.com/groups/2554431454823796/permalink/2596707550596186/)
+  * 
 
 * getting started
   * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
@@ -40,6 +47,6 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * XD to flutter
   * 區塊鍊
 * architecture
-  * clean architecture + TDD
-  * Domain Driven Design
+  * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
+  * [Domain Driven Design](https://www.facebook.com/groups/2554431454823796/permalink/2633521360248138/)
 * tbd...
