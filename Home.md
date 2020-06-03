@@ -9,6 +9,12 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
 * 最近活動
   * 2020/06/25 [Flutter Day](https://events.withgoogle.com/flutter-day/)
   * 2020/06/27~28 [第二屆 international  Flutter 線上黑客松來了！](https://www.facebook.com/groups/2554431454823796/permalink/2656020657998208/)
+
+* getting started
+  * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
+  * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
+  * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
+
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
   * [2020/05/30 開場簡報](https://www.canva.com/design/DAD9pIBVCDk/e3g_6m772kj7_L-Gebqckg/view#1)
@@ -31,10 +37,6 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * 03/11 多快出行 [link](https://www.facebook.com/groups/2554431454823796/permalink/2596707550596186/)
   * 
 
-* getting started
-  * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
-  * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
-  * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
 * widgets
 * flutter 觀念
   * key
