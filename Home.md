@@ -19,8 +19,6 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * [台灣 Flutter App 蒐集計畫](https://medium.com/flutter-taipei/%E5%8F%B0%E7%81%A3-flutter-app-%E8%92%90%E9%9B%86%E8%A8%88%E7%95%AB-3bc6a33255cd)
   * 投票 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2618409308426010/)
 
-.
-
 * 徵才
   * 05/05 Anytime App [link](https://www.facebook.com/groups/2554431454823796/permalink/2642565309343743/)
   * 04/20 鏡傳媒-READr [link](https://www.facebook.com/groups/2554431454823796/permalink/2630628057204135/)
@@ -44,8 +42,11 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
 * cool things
   * gSkinner
   * flare
-  * XD to flutter
   * 區塊鍊
+  * [AdobeXD x Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2649227675344173/)
+  * [實作 Flutter 播放直播](https://www.facebook.com/groups/2554431454823796/permalink/2605754893024785/)
+  * [Flutter WebRTC 1對1 視訊通話](https://www.facebook.com/groups/2554431454823796/permalink/2647954958804778/)
+  * [Implementing complex UI with Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2602541453346129/)
   * [FlutterUnit](https://github.com/toly1994328/FlutterUnit)
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
