@@ -7,8 +7,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Check-In)
 
 * 最近活動
-  * [第二屆 international  Flutter 線上黑客松來了！](https://www.facebook.com/groups/2554431454823796/permalink/2656020657998208/)
-  * [Flutter Day 2020/06/25](https://events.withgoogle.com/flutter-day/)
+  * 2020/06/25 [Flutter Day](https://events.withgoogle.com/flutter-day/)
+  * 2020/06/27~28 [第二屆 international  Flutter 線上黑客松來了！](https://www.facebook.com/groups/2554431454823796/permalink/2656020657998208/)
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
   * [2020/05/30 開場簡報](https://www.canva.com/design/DAD9pIBVCDk/e3g_6m772kj7_L-Gebqckg/view#1)
