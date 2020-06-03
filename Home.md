@@ -15,7 +15,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * [2019/09](https://medium.com/flutter-taipei/flutter-monthly-2019-09-b0ff73c033aa), [2019/10](https://medium.com/flutter-taipei/flutter-monthly-2019-10-74a742490b61), [2019/11](https://medium.com/flutter-taipei/flutter-monthly-2019-11-a3d320d1f8c3), [2019/12](https://medium.com/flutter-taipei/flutter-monthly-2019-12-ebecacf67de0), 
 
 * 其他連結
-  * medium -> [link](https://medium.com/@flutter.taipei)
+  * Medium -> [link](https://medium.com/@flutter.taipei)
   * [台灣 Flutter App 蒐集計畫](https://medium.com/flutter-taipei/%E5%8F%B0%E7%81%A3-flutter-app-%E8%92%90%E9%9B%86%E8%A8%88%E7%95%AB-3bc6a33255cd)
   * 投票 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2618409308426010/)
 
