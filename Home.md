@@ -7,6 +7,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Check-In)
 
 * Flutter Brunch
+  * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
   * [2020/05/30 開場簡報](https://www.canva.com/design/DAD9pIBVCDk/e3g_6m772kj7_L-Gebqckg/view#1)
     * [Multithreading in Flutter](https://drive.google.com/file/d/1e9GXp7mu8DD2g1bW9_H-p4QWLpWcisuw/view)
 * Flutter Taipei 月報
@@ -32,6 +33,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
 * getting started
   * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
+  * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
 * widgets
 * flutter 觀念
   * key
