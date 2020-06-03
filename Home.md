@@ -50,6 +50,8 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * 不同工具的比較 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2629490543984553)
 * cool things
   * gSkinner
+    * [Welcome to the Sparkle Party](https://www.youtube.com/watch?v=1AxXF038-lY) (Flutter Interact '19) 
+    * [Animations library](https://blog.gskinner.com/archives/2020/03/flutter-the-new-animations-library-explained.html)
   * flare
   * 區塊鍊
   * [AdobeXD x Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2649227675344173/)
