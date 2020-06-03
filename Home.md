@@ -53,6 +53,8 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * [Flutter WebRTC 1對1 視訊通話](https://www.facebook.com/groups/2554431454823796/permalink/2647954958804778/)
   * [Implementing complex UI with Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2602541453346129/)
   * [FlutterUnit](https://github.com/toly1994328/FlutterUnit)
+  * [How to Integrate Google Map](https://morioh.com/p/43ca094a8f45)
+
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
   * [Domain Driven Design](https://www.facebook.com/groups/2554431454823796/permalink/2633521360248138/)
