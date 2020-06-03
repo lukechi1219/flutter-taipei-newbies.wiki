@@ -26,6 +26,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * 4/15 TSMC -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2625835111016763/)
 
 * getting started
+  * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
 * widgets
 * flutter 觀念
   * key
