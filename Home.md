@@ -14,6 +14,10 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
   * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
+  * Dart 語言介紹
+    * [Dart Language(1)](https://ithelp.ithome.com.tw/articles/10215198)
+    * [Dart Language(2)](https://ithelp.ithome.com.tw/articles/10215205)
+    * [Dart Language(3)](https://ithelp.ithome.com.tw/articles/10215207)
 
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
