@@ -6,15 +6,12 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Check-In)
 
+* Flutter Brunch
+  * [2020/05/30 開場簡報](https://www.canva.com/design/DAD9pIBVCDk/e3g_6m772kj7_L-Gebqckg/view#1)
+    * [Multithreading in Flutter](https://drive.google.com/file/d/1e9GXp7mu8DD2g1bW9_H-p4QWLpWcisuw/view)
 * Flutter Taipei 月報
-  * [2020/05](https://medium.com/flutter-taipei/flutter-monthly-2020-05-7b8e0f683751)
-  * [2020/04](https://medium.com/flutter-taipei/flutter-monthly-2020-04-3cbdc4361e76)
-  * [2020/03](https://medium.com/flutter-taipei/flutter-monthly-2020-03-654972a3d8f5)
-  * [2020/02](https://medium.com/flutter-taipei/flutter-monthly-2020-02-41641276425d)
-  * [2019/12](https://medium.com/flutter-taipei/flutter-monthly-2019-12-ebecacf67de0)
-  * [2019/11](https://medium.com/flutter-taipei/flutter-monthly-2019-11-a3d320d1f8c3)
-  * [2019/10](https://medium.com/flutter-taipei/flutter-monthly-2019-10-74a742490b61)
-  * [2019/09](https://medium.com/flutter-taipei/flutter-monthly-2019-09-b0ff73c033aa)
+  * [2020/02](https://medium.com/flutter-taipei/flutter-monthly-2020-02-41641276425d), [2020/03](https://medium.com/flutter-taipei/flutter-monthly-2020-03-654972a3d8f5), [2020/04](https://medium.com/flutter-taipei/flutter-monthly-2020-04-3cbdc4361e76), [2020/05](https://medium.com/flutter-taipei/flutter-monthly-2020-05-7b8e0f683751), 
+  * [2019/09](https://medium.com/flutter-taipei/flutter-monthly-2019-09-b0ff73c033aa), [2019/10](https://medium.com/flutter-taipei/flutter-monthly-2019-10-74a742490b61), [2019/11](https://medium.com/flutter-taipei/flutter-monthly-2019-11-a3d320d1f8c3), [2019/12](https://medium.com/flutter-taipei/flutter-monthly-2019-12-ebecacf67de0), 
 
 * 其他連結
   * medium -> [link](https://medium.com/@flutter.taipei)
@@ -33,6 +30,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * 
 
 * getting started
+  * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
 * widgets
 * flutter 觀念
@@ -46,6 +44,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * flare
   * XD to flutter
   * 區塊鍊
+  * [FlutterUnit](https://github.com/toly1994328/FlutterUnit)
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
   * [Domain Driven Design](https://www.facebook.com/groups/2554431454823796/permalink/2633521360248138/)
