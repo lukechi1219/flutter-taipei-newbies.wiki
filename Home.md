@@ -14,6 +14,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
   * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
+  * [國外 4.7 星 Udemy Flutter Bootcamp](https://www.udemy.com/course/flutter-bootcamp-with-dart/)
   * Dart 語言介紹
     * [Dart Language(1)](https://ithelp.ithome.com.tw/articles/10215198)
     * [Dart Language(2)](https://ithelp.ithome.com.tw/articles/10215205)
