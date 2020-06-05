@@ -1,15 +1,23 @@
-Feel free to get to know each other or introduce yourself to other Flutter Taipei members!
+Flutter Taipei 在 Discord 上開設頻道囉 🎉🎉🎉
 
-And it's Okay to leave blank cells.
+歡迎到上面去自我介紹~
 
-自我介紹: 我是誰?怎麼稱呼 / 主要學什麼 / 熟悉的程式語言 / 對 Flutter 的想法 / 加入 Flutter Taipei 的原因 / 希望有什麼收穫
+✅ 以下為 Discord 連結，我們上面見！
+https://discord.gg/QHVnSVz
 
-&#x1F34E; _***please order table rows by Alphabetical order of names**_
+--
 
-| 怎麼稱呼  | 主要學什麼? <br> 熟悉的程式語言  | 興趣 | 對 Flutter 的想法  | 希望有什麼收穫 | other info |
-| - | - | - | - | - | - |
-| Luke Chi  | java/js web  | TDD, DDD <br> Clean Architecture <br> Audio Streaming <br> Map  | .  | .  | . |
-| tbd | - | - | - | - | - |
-| tbd | - | - | - | - | - |
-| tbd | - | - | - | - | - |
-| tbd | - | - | - | - | - |
+Hi！我是 Luke，
+May the Flutter be with you!!
+
+目前在遊戲產業公司擔任 web 資深工程師，前後端都有經驗 (js/java)，最近在研究 clean architecture。
+
+我其實是先喜歡上 Dart 才接觸 Flutter 的，算是愛屋及烏。
+
+會參加 Flutter Taipei 社團，主要是想多跟大家交流學習，但一方面也是覺得很喜歡這邊的氣氛。
+
+目前沒有在做 side project，短期目標是實做 Flutter Brunch 大家分享的範例專案，從實做中學習。
+
+不過我的確對開發語音直播 App 滿有興趣的。
+
+我有一兩位同事也對 Flutter 有興趣，歡迎有經驗的人跟我分享怎麼 燒到他們的方法。xD
