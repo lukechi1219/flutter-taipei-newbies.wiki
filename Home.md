@@ -21,6 +21,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
     * [Dart Language(1)](https://ithelp.ithome.com.tw/articles/10215198)
     * [Dart Language(2)](https://ithelp.ithome.com.tw/articles/10215205)
     * [Dart Language(3)](https://ithelp.ithome.com.tw/articles/10215207)
+  * icon -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2659142807685993/)
 
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
@@ -64,6 +65,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [Implementing complex UI with Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2602541453346129/)
   * [FlutterUnit](https://github.com/toly1994328/FlutterUnit)
   * [How to Integrate Google Map](https://morioh.com/p/43ca094a8f45)
+  * [ML Kit](https://www.facebook.com/groups/2554431454823796/permalink/2662950907305183/)
+  * [flutter_blue 套件實現藍牙對發車輛門鎖控制](https://www.facebook.com/groups/2554431454823796/permalink/2655856224681318/)
 
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
