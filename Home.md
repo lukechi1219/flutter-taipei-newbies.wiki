@@ -2,9 +2,9 @@ Welcome to the Flutter Taipei 新手村 wiki!
 
 About Flutter Taipei: 由一群熱愛Flutter的人經營的社團，以舉辦Flutter相關的技術活動為主。
 
-Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%98-flutter-taipei-1898bba0d2c1)
+Flutter Taipei 在 Discord 上開設頻道囉 🎉🎉🎉 -> [https://discord.gg/QHVnSVz](https://discord.gg/QHVnSVz)
 
-Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Check-In)
+Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%98-flutter-taipei-1898bba0d2c1)
 
 * 最近活動
   * 2020/06/25 [Flutter Day](https://events.withgoogle.com/flutter-day/)
@@ -33,6 +33,7 @@ Check In -> [here](https://github.com/lukechi1219/flutter-taipei-newbies/wiki/Ch
   * 投票 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2618409308426010/)
 
 * 徵才
+  * 06/05 ELSAGroup [link](https://www.facebook.com/groups/2554431454823796/permalink/2667363870197220/)
   * 05/05 Anytime App [link](https://www.facebook.com/groups/2554431454823796/permalink/2642565309343743/)
   * 04/20 鏡傳媒-READr [link](https://www.facebook.com/groups/2554431454823796/permalink/2630628057204135/)
   * 04/15 TSMC [link](https://www.facebook.com/groups/2554431454823796/permalink/2625835111016763/)
