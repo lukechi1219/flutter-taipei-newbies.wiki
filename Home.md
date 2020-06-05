@@ -24,7 +24,6 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
     * [Dart Language(1)](https://ithelp.ithome.com.tw/articles/10215198)
     * [Dart Language(2)](https://ithelp.ithome.com.tw/articles/10215205)
     * [Dart Language(3)](https://ithelp.ithome.com.tw/articles/10215207)
-  * icon -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2659142807685993/)
 
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
@@ -61,7 +60,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [Flutter Class Diagram — Widget](https://www.facebook.com/groups/2554431454823796/permalink/2615321705401437/)
 
 * icon
-  * how to [link](https://www.facebook.com/groups/2554431454823796/permalink/2659142807685993/)
+  * icon -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2659142807685993/)
 
 * i18n
   * [多國語系與在地化](https://www.facebook.com/groups/flutter.tw/permalink/565117700808488)
@@ -79,6 +78,16 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * 討論 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2613686172231657/)
   * BloC and flutter_hooks -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2628579157409025/)
   * 不同工具的比較 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2629490543984553)
+
+* 動畫 Animations
+  * [Animations done right](https://www.facebook.com/groups/2554431454823796/permalink/2614415808825360/)
+
+* 效能
+  * [瘦身圖片內存，讓 App 效能提升](https://www.facebook.com/groups/2554431454823796/permalink/2648420958758178/)
+  * [Flutter / React Native / Native 比較](https://www.facebook.com/groups/2554431454823796/permalink/2598321817101426/)
+
+* Flutter Web
+  * web support updates [2020/0430](https://www.facebook.com/groups/2554431454823796/permalink/2638067369793537/)
 
 * cool things
   * gSkinner
