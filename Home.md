@@ -53,7 +53,6 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * 04/14 依賴傳媒娛樂 [link](https://www.facebook.com/groups/2554431454823796/permalink/2625269887739952/)
   * 04/14 綺軒電子資訊 [link](https://www.facebook.com/groups/2554431454823796/permalink/2625273117739629/)
   * 03/11 多快出行 [link](https://www.facebook.com/groups/2554431454823796/permalink/2596707550596186/)
-  * 
 
 * widgets
   * [透過畫圖了解 Widget](https://www.facebook.com/groups/2554431454823796/permalink/2611863045747303/)
