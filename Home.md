@@ -57,12 +57,29 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * 
 
 * widgets
+  * [透過畫圖了解 Widget](https://www.facebook.com/groups/2554431454823796/permalink/2611863045747303/)
+  * [Flutter Class Diagram — Widget](https://www.facebook.com/groups/2554431454823796/permalink/2615321705401437/)
+
+* icon
+  * how to [link](https://www.facebook.com/groups/2554431454823796/permalink/2659142807685993/)
+
+* i18n
+  * [多國語系與在地化](https://www.facebook.com/groups/flutter.tw/permalink/565117700808488)
+
+* Font
+  * [Flutter Google Font 1.0.0](https://www.facebook.com/groups/2554431454823796/permalink/2636742939925980/)
+
 * flutter 觀念
-  * key
+  * [The Lifecycle Of The Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2604258873174387/)
+  * [Flutter Widget Key 看似很簡單](https://www.facebook.com/groups/2554431454823796/permalink/2605686973031577/)
+  * [Flutter 有四棵樹](https://www.facebook.com/groups/2554431454823796/permalink/2635084256758515/)
+  * [設定 environment variable](https://www.facebook.com/groups/2554431454823796/permalink/2600170926916515/)
+
 * state management
   * 討論 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2613686172231657/)
   * BloC and flutter_hooks -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2628579157409025/)
   * 不同工具的比較 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2629490543984553)
+
 * cool things
   * gSkinner
     * [Welcome to the Sparkle Party](https://www.youtube.com/watch?v=1AxXF038-lY) (Flutter Interact '19) 
@@ -81,4 +98,5 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
   * [Domain Driven Design](https://www.facebook.com/groups/2554431454823796/permalink/2633521360248138/)
+
 * tbd...
