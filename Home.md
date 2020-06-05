@@ -91,18 +91,31 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 * cool things
   * gSkinner
+    * [用戶體驗 UX 實驗](https://www.facebook.com/groups/flutter.tw/permalink/545275672792691/)
     * [Welcome to the Sparkle Party](https://www.youtube.com/watch?v=1AxXF038-lY) (Flutter Interact '19) 
+    * [Showcase](https://www.facebook.com/groups/2554431454823796/permalink/2583897568543851/)
     * [Animations library](https://blog.gskinner.com/archives/2020/03/flutter-the-new-animations-library-explained.html)
   * flare
+    * [Introducing Flutter development with Flare](https://www.facebook.com/groups/2554431454823796/permalink/2605548259712115/)
+    * [做動畫 with Rive](https://www.facebook.com/groups/2554431454823796/permalink/2578959355704339/)
   * 區塊鍊
+    * [建立以太坊虛擬貨幣交易](https://www.facebook.com/groups/2554431454823796/permalink/2644247439175530/)
+    * [區塊鏈虛擬貨幣錢包](https://www.facebook.com/groups/2554431454823796/permalink/2615539792046295/)
   * [AdobeXD x Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2649227675344173/)
   * [實作 Flutter 播放直播](https://www.facebook.com/groups/2554431454823796/permalink/2605754893024785/)
   * [Flutter WebRTC 1對1 視訊通話](https://www.facebook.com/groups/2554431454823796/permalink/2647954958804778/)
   * [Implementing complex UI with Flutter](https://www.facebook.com/groups/2554431454823796/permalink/2602541453346129/)
   * [FlutterUnit](https://github.com/toly1994328/FlutterUnit)
-  * [How to Integrate Google Map](https://morioh.com/p/43ca094a8f45)
+  * Google Maps
+    * [How to Integrate Google Map](https://morioh.com/p/43ca094a8f45)
+    * [Real-time Location Updates](https://www.facebook.com/groups/2554431454823796/permalink/2596411443959130/)
   * [ML Kit](https://www.facebook.com/groups/2554431454823796/permalink/2662950907305183/)
   * [flutter_blue 套件實現藍牙對發車輛門鎖控制](https://www.facebook.com/groups/2554431454823796/permalink/2655856224681318/)
+  * [GoogleSheet](https://www.facebook.com/groups/2554431454823796/permalink/2594445557489052/)
+  * [Flutter Clock Challenge 作品](https://www.facebook.com/groups/2554431454823796/permalink/2585828935017381/)
+  * [相機辨識問題](https://www.facebook.com/groups/2554431454823796/permalink/2581237735476501/)
+  * [Flutter + Unity3D AR](https://www.facebook.com/groups/2554431454823796/permalink/2580149752251966/)
+  * [口罩地圖](https://www.facebook.com/groups/2554431454823796/permalink/2569457183321223/)
 
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
