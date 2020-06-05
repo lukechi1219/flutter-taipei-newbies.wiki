@@ -30,6 +30,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
   * [2020/05/30 開場簡報](https://www.canva.com/design/DAD9pIBVCDk/e3g_6m772kj7_L-Gebqckg/view#1)
     * [Multithreading in Flutter](https://drive.google.com/file/d/1e9GXp7mu8DD2g1bW9_H-p4QWLpWcisuw/view)
+
 * Flutter Taipei 月報
   * [2020/02](https://medium.com/flutter-taipei/flutter-monthly-2020-02-41641276425d), [2020/03](https://medium.com/flutter-taipei/flutter-monthly-2020-03-654972a3d8f5), [2020/04](https://medium.com/flutter-taipei/flutter-monthly-2020-04-3cbdc4361e76), [2020/05](https://medium.com/flutter-taipei/flutter-monthly-2020-05-7b8e0f683751), 
   * [2019/09](https://medium.com/flutter-taipei/flutter-monthly-2019-09-b0ff73c033aa), [2019/10](https://medium.com/flutter-taipei/flutter-monthly-2019-10-74a742490b61), [2019/11](https://medium.com/flutter-taipei/flutter-monthly-2019-11-a3d320d1f8c3), [2019/12](https://medium.com/flutter-taipei/flutter-monthly-2019-12-ebecacf67de0), 
@@ -38,6 +39,12 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * Medium -> [link](https://medium.com/@flutter.taipei)
   * [台灣 Flutter App 蒐集計畫](https://medium.com/flutter-taipei/%E5%8F%B0%E7%81%A3-flutter-app-%E8%92%90%E9%9B%86%E8%A8%88%E7%95%AB-3bc6a33255cd)
   * 投票 -> [link](https://www.facebook.com/groups/2554431454823796/permalink/2618409308426010/)
+  * 陳董
+    * [追求帶來價值的能力](https://www.facebook.com/groups/2554431454823796/permalink/2648290075437933/)
+    * [視差滾動效果](https://www.facebook.com/groups/flutter.tw/permalink/521433781843547/)
+  * [@Lau Chun Yin Vincent 翻譯了 Flutter Interact 活動哦！](https://www.facebook.com/groups/2554431454823796/permalink/2568785486721726/)
+  * [Flutter Europe Talks](https://www.facebook.com/groups/2554431454823796/permalink/2600487463551528/)
+  * 外國工程師都怎樣聊天（吵架）？ [React Native vs Flutter](https://www.facebook.com/groups/213674062901469/permalink/329186334683574/)
 
 * 徵才
   * 06/05 ELSAGroup [link](https://www.facebook.com/groups/2554431454823796/permalink/2667363870197220/)
