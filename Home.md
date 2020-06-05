@@ -12,7 +12,10 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 * getting started
   * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
-  * [國外 4.7 星 Udemy Flutter Bootcamp](https://www.udemy.com/course/flutter-bootcamp-with-dart/)
+  * [前端工程師的 Flutter 新手村挑戰](https://ithelp.ithome.com.tw/users/20121111/ironman/2861)
+  * 國外 4.7 星 Udemy Flutter Bootcamp
+    * [課程官方網站](https://www.udemy.com/course/flutter-bootcamp-with-dart/)
+    * [推薦教材！好像不少人都有推這門喔～](https://www.facebook.com/groups/2554431454823796/permalink/2591392171127724/)
   * Flutter 官方 與 App Brewery 合作推出頗受好評的 [免費課程](https://www.facebook.com/groups/2554431454823796/permalink/2641845019415772/)
   * 這個 Github 上有不錯豐富的教學 :D [GSYTech](https://github.com/CarGuo)
   * [https://flutter.cn/](https://flutter.cn/)
