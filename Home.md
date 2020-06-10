@@ -11,6 +11,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * 2020/06/27~28 [第二屆 international  Flutter 線上黑客松來了！](https://www.facebook.com/groups/2554431454823796/permalink/2656020657998208/)
 
 * getting started
+  * [understanding-counter-app](https://medium.com/flutter-community/flutter-understanding-counter-app-ca89de564170)
   * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * [前端工程師的 Flutter 新手村挑戰](https://ithelp.ithome.com.tw/users/20121111/ironman/2861)
   * 國外 4.7 星 Udemy Flutter Bootcamp
@@ -120,5 +121,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
   * [Domain Driven Design](https://www.facebook.com/groups/2554431454823796/permalink/2633521360248138/)
+
+* code generation
+  * bloc_code_generator [Boilerplate code generation using Dart](https://medium.com/@saifulislamadar_12003/boilerplate-code-generation-using-dart-e2c08aa21bb7)
 
 * tbd...
