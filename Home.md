@@ -11,10 +11,13 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * 2020/06/27~28 [第二屆 international  Flutter 線上黑客松來了！](https://www.facebook.com/groups/2554431454823796/permalink/2656020657998208/)
 
 * getting started
-  * [2019-09 iT邦幫忙 Flutter](https://ithelp.ithome.com.tw/users/20119550/ironman/2221)
-  * [understanding-counter-app](https://medium.com/flutter-community/flutter-understanding-counter-app-ca89de564170)
-  * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
+  * [2019-09 iT邦幫忙 Flutter 介紹](https://ithelp.ithome.com.tw/users/20119550/ironman/2221)
   * [前端工程師的 Flutter 新手村挑戰](https://ithelp.ithome.com.tw/users/20121111/ironman/2861)
+  * [Flutter cheatbook](http://flutterexamples.com/) 😄 有許多 widget 各種屬性配上 infographic
+  * understanding-counter-app
+    * 中文版 tbd
+    * English version [understanding-counter-app](https://medium.com/flutter-community/flutter-understanding-counter-app-ca89de564170)
+  * [台灣 GDG 出的 Flutter 系列課程哦！](https://www.youtube.com/watch?v=QKOjoLIZm3s&list=PL5ZANox03XxfxdSURbT00ZvtxMcxM-QjK)
   * 國外 4.7 星 Udemy Flutter Bootcamp
     * [課程官方網站](https://www.udemy.com/course/flutter-bootcamp-with-dart/)
     * [推薦教材！好像不少人都有推這門喔～](https://www.facebook.com/groups/2554431454823796/permalink/2591392171127724/)
