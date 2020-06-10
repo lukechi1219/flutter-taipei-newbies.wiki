@@ -131,5 +131,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 * multi-thread?
   * [Flutter Engine线程管理与Dart Isolate机制](https://www.yuque.com/xytech/flutter/kwoww1)
+* dependency injection
+  * [Compile time Dependency Injection](https://sagarsuri56.hashnode.dev/compile-time-dependency-injection-in-flutter-cjxty3efh005fkvs14va5w339)
+  * [Understanding Dependency Injection In Flutter Using Provider](https://geekyants.com/blog/understanding-dependency-injection-in-flutter-using-provider-143)
 
 * tbd...
