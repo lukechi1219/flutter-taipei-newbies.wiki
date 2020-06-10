@@ -135,4 +135,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [Compile time Dependency Injection](https://sagarsuri56.hashnode.dev/compile-time-dependency-injection-in-flutter-cjxty3efh005fkvs14va5w339)
   * [Understanding Dependency Injection In Flutter Using Provider](https://geekyants.com/blog/understanding-dependency-injection-in-flutter-using-provider-143)
 
+* CI/CD
+  * [How to save 10% of Flutter development time every day?](https://medium.com/flutter-community/how-to-save-10-of-flutter-development-time-every-day-40c39833d1cb)
+
 * tbd...
