@@ -46,6 +46,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [Flutter Europe Talks](https://www.facebook.com/groups/2554431454823796/permalink/2600487463551528/)
   * 外國工程師都怎樣聊天（吵架）？ [React Native vs Flutter](https://www.facebook.com/groups/213674062901469/permalink/329186334683574/)
   * [https://www.code4flutter.com/](https://www.code4flutter.com/)
+  * [闲鱼技术 / Flutter](https://www.yuque.com/xytech/flutter)
 
 * 徵才
   * 06/05 ELSAGroup [link](https://www.facebook.com/groups/2554431454823796/permalink/2667363870197220/)
@@ -65,6 +66,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 * i18n
   * [多國語系與在地化](https://www.facebook.com/groups/flutter.tw/permalink/565117700808488)
+  * [a-new-approach-of-localization](https://medium.com/@kingwu/a-new-approach-of-localization-in-flutter-e18bfb2b14ab)
 
 * Font
   * [Flutter Google Font 1.0.0](https://www.facebook.com/groups/2554431454823796/permalink/2636742939925980/)
