@@ -95,6 +95,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * web support updates [2020/0430](https://www.facebook.com/groups/2554431454823796/permalink/2638067369793537/)
 
 * cool things
+  * [指紋與臉部辨識](https://www.jianshu.com/p/06ba43743b1f) (簡中
   * gSkinner
     * [用戶體驗 UX 實驗](https://www.facebook.com/groups/flutter.tw/permalink/545275672792691/)
     * [Welcome to the Sparkle Party](https://www.youtube.com/watch?v=1AxXF038-lY) (Flutter Interact '19) 
@@ -121,6 +122,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [相機辨識問題](https://www.facebook.com/groups/2554431454823796/permalink/2581237735476501/)
   * [Flutter + Unity3D AR](https://www.facebook.com/groups/2554431454823796/permalink/2580149752251966/)
   * [口罩地圖](https://www.facebook.com/groups/2554431454823796/permalink/2569457183321223/)
+  * [有人為自己 5歲的女兒 , 寫了一個 聽力-拼字 練習程式](https://blog.greenroots.info/how-flutter-and-google-cloud-platform-came-together-to-solve-a-learning-problem-cjxj9uwng001i27s14hf61teg)
 
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
