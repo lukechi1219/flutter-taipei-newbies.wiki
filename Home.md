@@ -126,6 +126,16 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [Flutter + Unity3D AR](https://www.facebook.com/groups/2554431454823796/permalink/2580149752251966/)
   * [口罩地圖](https://www.facebook.com/groups/2554431454823796/permalink/2569457183321223/)
   * [有人為自己 5歲的女兒 , 寫了一個 聽力-拼字 練習程式](https://blog.greenroots.info/how-flutter-and-google-cloud-platform-came-together-to-solve-a-learning-problem-cjxj9uwng001i27s14hf61teg)
+  * Flutter EChart
+    * [flutter_echarts](https://pub.dev/packages/flutter_echarts)
+    * [flutter_echarts cn](https://github.com/entronad/flutter_echarts/blob/master/README_CN.md)
+    * [Reactive Echarts Flutter Widget](https://medium.com/analytics-vidhya/reactive-echarts-flutter-widget-fedab7f3c52f)
+    * [A performance optimization of Flutter WebView](https://levelup.gitconnected.com/a-performance-optimization-of-flutter-webview-6afa1a5b4300)
+    * others
+      * [twitter](https://twitter.com/pissang1/status/880450979669262336)
+      * [ny-manhattan-buildings](https://medium.com/mapli/how-we-made-the-ny-manhattan-buildings-3d-map-6d4bdc539bf2)
+      * [manhattan-buildings](https://ny.curbed.com/2018/4/23/17271092/manhattan-buildings-data-visualization-taylor-baldwin)
+      * [manhattan-a-3d](https://cityhall.viewing.nyc/all-the-buildings-in-manhattan-a-3d-interactive-map-of-the-city-skyline/)
 
 * architecture
   * [clean architecture + TDD](https://www.facebook.com/groups/2554431454823796/permalink/2594446697488938/)
