@@ -53,6 +53,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [闲鱼技术 / Flutter](https://www.yuque.com/xytech/flutter)
   * [闲鱼 GMTC2019演讲实录|闲鱼基于Flutter的架构演进与创新](https://www.tuicool.com/articles/MJNbAjZ)
   * https://project-awesome.org/Solido/awesome-flutter
+
 * 徵才
   * 06/05 ELSAGroup [link](https://www.facebook.com/groups/2554431454823796/permalink/2667363870197220/)
   * 05/05 Anytime App [link](https://www.facebook.com/groups/2554431454823796/permalink/2642565309343743/)
