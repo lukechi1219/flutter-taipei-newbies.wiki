@@ -4,6 +4,14 @@ About Flutter Taipei: 由一群熱愛Flutter的人經營的社團，以舉辦Flu
 
 Flutter Taipei 在 Discord 上開設頻道囉 🎉🎉🎉 -> [https://discord.gg/QHVnSVz](https://discord.gg/QHVnSVz)
 
+--------
+* 正確 import Flutter 專案的方式
+  * AndroidStudio
+    * 千萬不要選 New > Project from existing sources option for Flutter projects.
+    * https://flutter.dev/docs/development/tools/android-studio#creating-a-new-project-from-existing-source-code
+
+--------
+
 Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%98-flutter-taipei-1898bba0d2c1)
 
 * 最近活動
