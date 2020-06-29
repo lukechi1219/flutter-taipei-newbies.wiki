@@ -180,4 +180,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 * beautiful sites
   * https://flutter.ph/hackathon2019/
 
+* performance 
+  * https://www.youtube.com/watch?v=PKGguGUwSYE
+
 * tbd...
