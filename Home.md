@@ -68,6 +68,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [闲鱼技术 / Flutter](https://www.yuque.com/xytech/flutter)
   * [闲鱼 GMTC2019演讲实录|闲鱼基于Flutter的架构演进与创新](https://www.tuicool.com/articles/MJNbAjZ)
   * https://project-awesome.org/Solido/awesome-flutter
+  * https://flutterx.com/
+
 
 * 徵才
   * 06/05 ELSAGroup [link](https://www.facebook.com/groups/2554431454823796/permalink/2667363870197220/)
@@ -161,7 +163,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * bloc_code_generator [Boilerplate code generation using Dart](https://medium.com/@saifulislamadar_12003/boilerplate-code-generation-using-dart-e2c08aa21bb7)
 
 * multi-thread?
-  * [Flutter Engine线程管理与Dart Isolate机制](https://www.yuque.com/xytech/flutter/kwoww1)
+  * https://medium.com/flutterdevs/threading-in-flutter-e5b84c7d8d31
+  * [Flutter Engine 线程管理与 Dart Isolate 机制](https://www.yuque.com/xytech/flutter/kwoww1)
 * dependency injection
   * [Compile time Dependency Injection](https://sagarsuri56.hashnode.dev/compile-time-dependency-injection-in-flutter-cjxty3efh005fkvs14va5w339)
   * [Understanding Dependency Injection In Flutter Using Provider](https://geekyants.com/blog/understanding-dependency-injection-in-flutter-using-provider-143)
