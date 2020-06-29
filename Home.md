@@ -37,6 +37,13 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
     * [Dart Language(1)](https://ithelp.ithome.com.tw/articles/10215198)
     * [Dart Language(2)](https://ithelp.ithome.com.tw/articles/10215205)
     * [Dart Language(3)](https://ithelp.ithome.com.tw/articles/10215207)
+  * A Developer’s Guide to Flutter: Step by Step
+    * https://blog.solutelabs.com/flutter-tutorial-for-developers-step-by-step-guide-to-building-apps-28a70040edb9
+  * How to take my flutter skills to a professional level?
+    * https://www.reddit.com/r/FlutterDev/comments/gsuxgs/how_to_take_my_flutter_skills_to_a_professional/
+  * Reso Coder
+    * https://trshow.info/on/SIvrn68cUk8CS8MbtBmBkA.html
+  * .
 
 * Flutter Brunch
   * [FlutterBrunch 練習與討論](https://docs.google.com/spreadsheets/d/1i12Nmwku6Kl2BpVD9uQy8ic8gnBuLHk8VVPjOiSWKrk/edit)
@@ -161,5 +168,10 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
 
 * CI/CD
   * [How to save 10% of Flutter development time every day?](https://medium.com/flutter-community/how-to-save-10-of-flutter-development-time-every-day-40c39833d1cb)
+
+* moor
+  * https://resocoder.com/2019/06/26/moor-room-for-flutter-tables-queries-fluent-sqlite-database/
+  * https://pub.dev/publishers/simonbinder.eu/packages
+  * https://moor.simonbinder.eu/docs/getting-started/
 
 * tbd...
