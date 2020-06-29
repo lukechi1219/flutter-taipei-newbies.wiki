@@ -177,4 +177,7 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * https://pub.dev/publishers/simonbinder.eu/packages
   * https://moor.simonbinder.eu/docs/getting-started/
 
+* beautiful sites
+  * https://flutter.ph/hackathon2019/
+
 * tbd...
