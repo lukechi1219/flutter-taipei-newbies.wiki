@@ -69,6 +69,8 @@ Flutter Taipei [詳細介紹](https://medium.com/flutter-taipei/%E8%AA%8D%E8%AD%
   * [闲鱼 GMTC2019演讲实录|闲鱼基于Flutter的架构演进与创新](https://www.tuicool.com/articles/MJNbAjZ)
   * https://project-awesome.org/Solido/awesome-flutter
   * https://flutterx.com/
+  * 【專訪】AMPOS：顛覆傳統人才管理的 Flutter App
+    * https://medium.com/flutter-taipei/%E5%B0%88%E8%A8%AA-ampos-%E9%A1%9B%E8%A6%86%E5%82%B3%E7%B5%B1%E4%BA%BA%E6%89%8D%E7%AE%A1%E7%90%86%E7%9A%84-flutter-app-b0a24930755e
 
 
 * 徵才
